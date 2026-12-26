@@ -41,6 +41,7 @@ Building reproducible Linux distributions, Sphinx mixnets, browser/WebGPU develo
 | **VPS Fleet & Studio Stream** | 24/7 Autonomous Fleet | [`NullAITech/zoth-vps-studio-stream`](https://github.com/NullAITech/zoth-vps-studio-stream) | **24/7 Autonomous VPS Fleet** & live Studio Stream runtime |
 | **1nc0gn30 Sovereign Hub** | **[1nc0gn30.si](https://1nc0gn30.si)** | [`1nc0gn30/1nc0gn30.si`](https://github.com/1nc0gn30/1nc0gn30.si) | **360° Orbital Turntable Vortex** & open-access 88-tool directory |
 | **Neal Frazier Tech** | **[nealfrazier.tech](https://www.nealfrazier.tech)** | [`1nc0gn30/nealfrazier-tech`](https://github.com/1nc0gn30/nealfrazier-tech) | **Custom web engineering, AI agents & 100 Websites in 30 Days AI Autopilot hub** |
+| **9 Free Interactive Courses** | **[nealfrazier.tech/learn](https://www.nealfrazier.tech/learn)** | [`free-programming-books#13921`](https://github.com/EbookFoundation/free-programming-books/pull/13921) | Linux, Python 3, Python Math, C11 (`gcc -Werror`), JS ES2025, PowerShell 7, AI Eng, CISA GRC & Stripe — 100% free, zero logins, 30 languages + RTL (`74/74` tests) |
 | **Muse Code Linux** | **[zoth.tech](https://zoth.tech)** | [`NullAITech/muse-code-linux`](https://github.com/NullAITech/muse-code-linux) | Multi-model Linux terminal coding agent harness |
 
 ---
