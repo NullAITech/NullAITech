@@ -16,6 +16,8 @@ Building reproducible Linux distributions, Sphinx mixnets, browser/WebGPU develo
 [![Zoth Studio v2](https://img.shields.io/badge/zoth.tech-87_TOOLS_%C2%B7_45_WORKSTATIONS-38BDF8?style=for-the-badge&logoColor=black)](https://zoth.tech)
 [![ZothOS v3.4.0](https://img.shields.io/badge/zoth.tech/os-ZOTHOS_v3.4.0_%C2%B7_446_CLIS-10B981?style=for-the-badge&logo=linux&logoColor=black)](https://zoth.tech/os)
 [![ZothOS-Lite v1.3.0](https://img.shields.io/badge/zoth.tech%2Flite-AMNESIC_RAM_OS_v1.3.0-94A3B8?style=for-the-badge&logoColor=black)](https://zoth.tech/lite)
+[![1nc0gn30.si](https://img.shields.io/badge/1nc0gn30.si-SOVEREIGN_HUB_%26_88_TOOLS-D4AF37?style=for-the-badge&logoColor=black)](https://1nc0gn30.si)
+[![Neal Frazier Tech](https://img.shields.io/badge/nealfrazier.tech-WEB_ENGINEERING_%26_AUTOPILOT-22D3EE?style=for-the-badge&logoColor=black)](https://www.nealfrazier.tech)
 [![ZothNet v1.7.0](https://img.shields.io/badge/zoth.tech/net-SPHINX_MIXNET_v1.7.0-F59E0B?style=for-the-badge&logoColor=black)](https://zoth.tech/net)
 
 </div>
@@ -37,6 +39,8 @@ Building reproducible Linux distributions, Sphinx mixnets, browser/WebGPU develo
 | **FieldKit & Ghost Byte** | **[nullai-fieldkit.netlify.app](https://nullai-fieldkit.netlify.app)** · **[nullai.tech](https://nullai.tech)** | [`NullAITech/fieldkit`](https://github.com/NullAITech/fieldkit) · [`NullAITech/nullai-fieldkit`](https://github.com/NullAITech/nullai-fieldkit) | Offline-capable local AI field toolkit, Ghost Byte 3D engine, and AEO/LLM discovery manifests (`/llms.txt`, `/manifest.json`) |
 | **Neuro-Memory Daemon** | **[neuro-memory-daemon.netlify.app](https://neuro-memory-daemon.netlify.app)** | [`NullAITech/neuro-memory-daemon`](https://github.com/NullAITech/neuro-memory-daemon) | **Biomorphic STDP Synaptic Cortex** (`127.0.0.1:8094`, `41,690+` engrams, 21 Ring-0 MCP tools, Obsidian Second Brain sync) |
 | **VPS Fleet & Studio Stream** | 24/7 Autonomous Fleet | [`NullAITech/zoth-vps-studio-stream`](https://github.com/NullAITech/zoth-vps-studio-stream) | **24/7 Autonomous VPS Fleet** & live Studio Stream runtime |
+| **1nc0gn30 Sovereign Hub** | **[1nc0gn30.si](https://1nc0gn30.si)** | [`1nc0gn30/1nc0gn30.si`](https://github.com/1nc0gn30/1nc0gn30.si) | **360° Orbital Turntable Vortex** & open-access 88-tool directory |
+| **Neal Frazier Tech** | **[nealfrazier.tech](https://www.nealfrazier.tech)** | [`1nc0gn30/nealfrazier-tech`](https://github.com/1nc0gn30/nealfrazier-tech) | **Custom web engineering, AI agents & 100 Websites in 30 Days AI Autopilot hub** |
 | **Muse Code Linux** | **[zoth.tech](https://zoth.tech)** | [`NullAITech/muse-code-linux`](https://github.com/NullAITech/muse-code-linux) | Multi-model Linux terminal coding agent harness |
 
 ---
